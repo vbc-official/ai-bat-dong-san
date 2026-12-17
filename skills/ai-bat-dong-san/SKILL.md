@@ -14,7 +14,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Bất Động Sản — Tin Đăng Chuẩn Pháp Lý & Tài Liệu Bán Hàng
+# AI Bất Động Sản - Tin Đăng Chuẩn Pháp Lý & Tài Liệu Bán Hàng
 
 Kỹ năng này hỗ trợ môi giới và chuyên viên kinh doanh bất động sản tại Việt Nam tạo ra tin đăng chuyển đổi cao trên các kênh phổ biến (Batdongsan.com.vn, Chợ Tốt, Facebook), tài liệu giới thiệu dự án (Sales Kit / Brochure) và kịch bản tư vấn sát tâm lý từng nhóm khách hàng.
 
@@ -47,19 +47,19 @@ Nếu môi giới chỉ đưa thông tin vắn tắt (ví dụ: *"bán nhà Q7, 
    - Chuẩn hóa thuật ngữ: phân biệt rõ Sổ hồng riêng, Sổ đỏ, Hợp đồng mua bán (HĐMB), đất thổ cư vs đất nông nghiệp, và cảnh báo rủi ro nếu giao dịch bằng Vi bằng hoặc giấy tay.
    - Không dùng từ ngữ tuyệt đối hóa sai quy định quảng cáo (*"duy nhất"*, *"rẻ nhất thị trường"*) nếu không có căn cứ đối chiếu.
 2. **Tối ưu Tiêu đề (Hook) theo từng nền tảng:**
-   - **Batdongsan.com.vn / Chợ Tốt:** Chứa từ khóa tìm kiếm chính (`Loại hình + Khu vực + Diện tích/Mặt tiền + Pháp lý + Giá nổi bật`). Độ dài tối ưu 60–90 ký tự.
+   - **Batdongsan.com.vn / Chợ Tốt:** Chứa từ khóa tìm kiếm chính (`Loại hình + Khu vực + Diện tích/Mặt tiền + Pháp lý + Giá nổi bật`). Độ dài tối ưu 60-90 ký tự.
    - **Facebook / Zalo:** Đánh vào nỗi đau hoặc khao khát của người mua (ví dụ: *Hẻm xe hơi quay đầu, dọn vào ở ngay, giá hiếm khu vực...*).
 3. **Cấu trúc hóa nội dung tin đăng (AIDA bất động sản):**
    - **Mở đầu (Attention):** Điểm đắt giá nhất của bất động sản (vị trí, giá tốt hơn thị trường, pháp lý sạch).
    - **Thông số (Interest):** Trình bày dạng gạch đầu dòng rõ ràng (Diện tích, Kết cấu, Hướng, Pháp lý, Giá) để khách đọc lướt trong 5 giây.
-   - **Tiện ích & Tiềm năng (Desire):** Tiện ích bán kính 500m–2km (trường học, bệnh viện, siêu thị, metro/vành đai) và động lực tăng giá thực tế.
+   - **Tiện ích & Tiềm năng (Desire):** Tiện ích bán kính 500m-2km (trường học, bệnh viện, siêu thị, metro/vành đai) và động lực tăng giá thực tế.
    - **Kêu gọi hành động (Action):** Lời mời xem nhà thực tế, cam kết thông tin thật, số điện thoại/Zalo liên hệ.
 4. **Xây dựng Tài liệu dự án & Kịch bản tư vấn (nếu yêu cầu):**
    - **Sales Kit / Brochure:** Chia theo các khối: Tổng quan dự án → Vị trí kết nối → Mặt bằng & Thiết kế → Tiện ích nội/ngoại khu → Chính sách bán hàng & Tiến độ thanh toán.
    - **Kịch bản tư vấn:** Tách riêng luận điểm cho **Khách ở thực** (an ninh, trường học, phí quản lý, ánh sáng, công năng) và **Khách đầu tư** (tỷ suất cho thuê, đòn bẩy lãi suất, thanh khoản, hạ tầng sắp triển khai).
 5. **Tối ưu phân phối đa kênh (Multi-channel Adaptation):**
    - **Batdongsan.com.vn / Chợ Tốt:** Ưu tiên từ khóa địa danh hành chính + thông số chuẩn, hạn chế icon lòe loẹt để tránh bị đánh giá spam tin.
-   - **Facebook / Group cư dân:** Mở đầu bằng 2 dòng gây tò mò (trước nút "Xem thêm"), kể câu chuyện thực tế về căn nhà/chủ nhà và đính kèm gợi ý bộ 4–6 góc ảnh cần chụp (mặt tiền, phòng khách, bếp, sổ hồng che thông tin nhạy cảm).
+   - **Facebook / Group cư dân:** Mở đầu bằng 2 dòng gây tò mò (trước nút "Xem thêm"), kể câu chuyện thực tế về căn nhà/chủ nhà và đính kèm gợi ý bộ 4-6 góc ảnh cần chụp (mặt tiền, phòng khách, bếp, sổ hồng che thông tin nhạy cảm).
 
 ## Quy tắc xử lý tình huống nhạy cảm (Real Estate Guardrails)
 
@@ -68,12 +68,12 @@ Nếu môi giới chỉ đưa thông tin vắn tắt (ví dụ: *"bán nhà Q7, 
 - **So sánh nhanh góc nhìn tư vấn (Ở thực vs Đầu tư):**
   - **Khách mua ở thực:** Quan tâm môi trường sống, hàng xóm, tiếng ồn, khoảng cách tới trường học/bệnh viện, chi phí sinh hoạt/phí quản lý hàng tháng và phong thủy hướng nhà.
   - **Khách đầu tư dòng tiền:** Quan tâm tỷ suất cho thuê ròng (%/năm), tỷ lệ lấp đầy khu vực, chi phí sửa chữa/nội thất ban đầu và nhóm khách thuê mục tiêu.
-  - **Khách đầu tư lãi vốn:** Quan tâm đơn giá/m² so với mặt bằng chung, quy hoạch hạ tầng giao thông (Vành đai, Metro, cầu mới) trong 1–3 năm tới và tính thanh khoản khi ra hàng.
+  - **Khách đầu tư lãi vốn:** Quan tâm đơn giá/m² so với mặt bằng chung, quy hoạch hạ tầng giao thông (Vành đai, Metro, cầu mới) trong 1-3 năm tới và tính thanh khoản khi ra hàng.
 - **Lưu ý bảo mật thông tin sổ đỏ:** Khi gợi ý môi giới đăng ảnh sổ hồng/sổ đỏ lên mạng xã hội, luôn nhắc che số thửa, số tờ bản đồ hoặc thông tin CCCD của chủ nhà bằng watermark.
 - **Checklist chuẩn bị nội dung trước khi đăng tin:**
   - Kiểm tra đối chiếu diện tích đất vs diện tích sàn xây dựng trên sổ thực tế để tránh ghi nhầm khiến khách mất thiện cảm khi đi xem nhà.
   - Xác định rõ giá bán đã bao gồm nội thất (dính tường hay toàn bộ nội thất rời) và bên nào chịu thuế phí sang tên công chứng.
-  - Đề xuất 3 khung giờ vàng đăng bài trên hội nhóm Facebook (07:30–08:30, 11:30–13:00, 20:00–21:30) để tối đa lượng tương tác tự nhiên.
+  - Đề xuất 3 khung giờ vàng đăng bài trên hội nhóm Facebook (07:30-08:30, 11:30-13:00, 20:00-21:30) để tối đa lượng tương tác tự nhiên.
   - Chuẩn bị sẵn câu trả lời ngắn gọn khi khách nhắn tin hỏi địa chỉ chính xác hoặc xin vị trí ghim bản đồ (Google Maps).
   - Nếu dự án đang mở bán theo đợt (Booking/Giỏ hàng mới), ghi rõ thời gian mở bán, số tiền giữ chỗ có hoàn lại và chính sách ưu đãi đặt chỗ sớm (Early Bird).
   - Đối với sản phẩm cho thuê, nêu rõ tiền cọc (thường 2 tháng), kỳ thanh toán, thời hạn hợp đồng tối thiểu và các chi phí vận hành (điện, nước, phí quản lý, gửi xe).
@@ -86,7 +86,7 @@ Tùy theo yêu cầu của môi giới, đầu ra bao gồm các phần sau:
 1. **Bộ 3 phương án Tiêu đề tin đăng** (1 chuẩn SEO sàn BĐS, 1 nhấn mạnh giá/thanh khoản, 1 nhấn mạnh phong cách sống).
 2. **Bài viết Tin đăng hoàn chỉnh** theo từng kênh (Batdongsan.com.vn / Chợ Tốt / Facebook) với bảng thông số chuẩn hóa.
 3. **Cấu trúc Sales Kit / Brochure dự án** (khi làm tài liệu dự án: tóm tắt 5 điểm bán hàng độc nhất - USP, bảng chính sách thanh toán).
-4. **Kịch bản tư vấn & Xử lý từ chối** (so sánh góc nhìn Mua ở thực vs Đầu tư, kèm 2–3 câu trả lời mẫu khi khách chê giá cao hoặc lo ngại pháp lý).
+4. **Kịch bản tư vấn & Xử lý từ chối** (so sánh góc nhìn Mua ở thực vs Đầu tư, kèm 2-3 câu trả lời mẫu khi khách chê giá cao hoặc lo ngại pháp lý).
 
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
 
@@ -97,4 +97,4 @@ Trước khi hoàn tất, kiểm tra kỹ các tiêu chí sau và tham khảo m�
 - [ ] **Phân tách rõ chân dung khách:** Luận điểm tư vấn cho khách ở thực không bị trộn lẫn vô lý với khách lướt sóng/đầu tư dòng tiền.
 - [ ] **Dễ đọc trên di động:** Chia đoạn ngắn, có biểu tượng/gạch đầu dòng hợp lý (không lạm dụng quá nhiều emoji gây rối mắt trên sàn BĐS).
 - [ ] **Lời kêu gọi hành động (CTA) rõ ràng:** Có số điện thoại placeholder `[SĐT/Zalo]` và lý do thúc đẩy khách hẹn lịch xem nhà.
-- [ ] **Không thiếu thông số chốt:** Đảm bảo có đủ 5 thông số khách hỏi đầu tiên (Vị trí – Diện tích – Kết cấu – Pháp lý – Giá).
+- [ ] **Không thiếu thông số chốt:** Đảm bảo có đủ 5 thông số khách hỏi đầu tiên (Vị trí - Diện tích - Kết cấu - Pháp lý - Giá).

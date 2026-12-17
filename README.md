@@ -1,6 +1,6 @@
-# AI Bất Động Sản (`AI-28`)
+# AI Bất Động Sản
 
-> **Viết tin đăng và tạo tài liệu giới thiệu dự án.** — Dành cho **Môi giới bất động sản** | Phân nhóm: **Việt Nam** | Danh mục: `Marketing, Writing, Made for Vietnam`
+> **Viết tin đăng và tạo tài liệu giới thiệu dự án.** - Dành cho **Môi giới bất động sản** | Phân nhóm: **Việt Nam** | Danh mục: `Marketing, Writing, Made for Vietnam`
 
 Viết tin đăng và tạo tài liệu giới thiệu dự án.
 
@@ -23,8 +23,8 @@ Viết tin đăng và tạo tài liệu giới thiệu dự án.
 
 ## Tài liệu bên trong
 
-- [skills/ai-bat-dong-san/SKILL.md](./skills/ai-bat-dong-san/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-bat-dong-san/references/templates.md](./skills/ai-bat-dong-san/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-bat-dong-san/SKILL.md](./skills/ai-bat-dong-san/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-bat-dong-san/references/templates.md](./skills/ai-bat-dong-san/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +46,5 @@ Chép thư mục `skills/ai-bat-dong-san/` vào thư mục skills tương ứng 
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

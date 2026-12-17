@@ -1,4 +1,4 @@
-# Mẫu Tham Khảo & Ví Dụ Thực Tế — AI Bất Động Sản
+# Mẫu Tham Khảo & Ví Dụ Thực Tế - AI Bất Động Sản
 
 ## Mẫu 1: Tin Đăng Chuẩn SEO Sàn BĐS (Batdongsan.com.vn / Chợ Tốt)
 
@@ -38,7 +38,7 @@ Liên hệ xem nhà thực tế (24/7): [Tên môi giới] - [SĐT/Zalo] (Cam k�
 - **Xử lý từ chối nhanh:** Khi khách chê giá cao → so sánh đơn giá/m2 với 2 sản phẩm lân cận cùng pháp lý; khi khách lo tiến độ → cung cấp giấy phép xây dựng & bảo lãnh ngân hàng.
 ```
 
-## Ví Dụ Hoàn Chỉnh (Worked Example — Nhà Phố Quận 7, TP.HCM)
+## Ví Dụ Hoàn Chỉnh (Worked Example - Nhà Phố Quận 7, TP.HCM)
 
 **3 Phương án Tiêu đề:**
 1. *(Chuẩn SEO)* Bán nhà hẻm xe hơi Lâm Văn Bền, Quận 7 - 80m2 (4x20m), 3 tầng, Sổ hồng riêng, chỉ 6,5 tỷ
@@ -47,7 +47,7 @@ Liên hệ xem nhà thực tế (24/7): [Tên môi giới] - [SĐT/Zalo] (Cam k�
 
 **Nội dung tin đăng (Batdongsan.com.vn):**
 
-Chủ nhà cần chuyển công tác nên bán gấp căn nhà tâm huyết tại đường Lâm Văn Bền, Phường Tân Kiểng, Quận 7 — khu dân cư hiện hữu, an ninh, xe hơi 7 chỗ vào tận nhà.
+Chủ nhà cần chuyển công tác nên bán gấp căn nhà tâm huyết tại đường Lâm Văn Bền, Phường Tân Kiểng, Quận 7 - khu dân cư hiện hữu, an ninh, xe hơi 7 chỗ vào tận nhà.
 
 - **Diện tích:** 80m² (Ngang 4m × Dài 20m, vuông vức không lỗi phong thủy).
 - **Kết cấu:** 1 trệt, 2 lầu đúc kiên cố (4 phòng ngủ, 4 WC, phòng khách rộng, bếp, sân phơi).
@@ -55,6 +55,6 @@ Chủ nhà cần chuyển công tác nên bán gấp căn nhà tâm huyết tạ
 - **Pháp lý:** Sổ hồng riêng chính chủ, đã hoàn công đầy đủ, không quy hoạch, hỗ trợ vay ngân hàng nếu cần.
 - **Giá bán:** **6,5 tỷ** (Thương lượng trực tiếp chính chủ cho khách thiện chí).
 
-**Tiện ích & Kết nối:** Chỉ 3 phút ra Nguyễn Thị Thập, 5 phút tới Lotte Mart Quận 7 và KĐT Phú Mỹ Hưng; bán kính 500m có đầy đủ trường cấp 1–2–3, chợ Tân Kiểng và phòng khám.
+**Tiện ích & Kết nối:** Chỉ 3 phút ra Nguyễn Thị Thập, 5 phút tới Lotte Mart Quận 7 và KĐT Phú Mỹ Hưng; bán kính 500m có đầy đủ trường cấp 1-2-3, chợ Tân Kiểng và phòng khám.
 
-Liên hệ xem nhà thực tế: **[Tên môi giới] – [09xx.xxx.xxx]** (Zalo/Call 24/7, làm việc trực tiếp chính chủ).
+Liên hệ xem nhà thực tế: **[Tên môi giới] - [09xx.xxx.xxx]** (Zalo/Call 24/7, làm việc trực tiếp chính chủ).
