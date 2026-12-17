@@ -16,6 +16,8 @@ metadata:
 
 # AI Bất Động Sản - Tin Đăng Chuẩn Pháp Lý & Tài Liệu Bán Hàng
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này hỗ trợ môi giới và chuyên viên kinh doanh bất động sản tại Việt Nam tạo ra tin đăng chuyển đổi cao trên các kênh phổ biến (Batdongsan.com.vn, Chợ Tốt, Facebook), tài liệu giới thiệu dự án (Sales Kit / Brochure) và kịch bản tư vấn sát tâm lý từng nhóm khách hàng.
 
 ## Khi nào kích hoạt (When to Use)
