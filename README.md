@@ -1,20 +1,20 @@
 # AI Bất Động Sản
 
-> **EN:** Write real estate listings and project sales kits | **VI:** Viết tin đăng và tạo tài liệu giới thiệu dự án
-> **Target Users / Đối tượng:** Real Estate Agents / Môi giới bất động sản | **Group:** Việt Nam | **Categories:** `Marketing, Writing, Made for Vietnam`
+> **Mô tả:** Viết tin đăng và tạo tài liệu giới thiệu dự án
+> **Đối tượng:** Môi giới bất động sản | **Nhóm:** Việt Nam | **Danh mục:** `Marketing, Writing, Made for Vietnam`
 
-Write real estate listings and project sales kits. Viết tin đăng và tạo tài liệu giới thiệu dự án.
+Viết tin đăng và tạo tài liệu giới thiệu dự án.
 
 ---
 
-## When to Use / Khi nào sử dụng
+## Khi nào sử dụng
 
 - Cần viết tin đăng bán hoặc cho thuê nhà phố, đất nền, căn hộ chung cư, biệt thự, shophouse lên Batdongsan.com.vn, Chợ Tốt, Zalo hoặc Facebook.
 - Cần biên soạn nội dung Sales Kit, Brochure hoặc bài PR giới thiệu dự án bất động sản mới mở bán.
 - Cần chuẩn bị kịch bản gọi điện (Telesales), tin nhắn chăm sóc hoặc tư vấn trực tiếp cho hai tệp khách khác nhau: **khách mua ở thực** và **khách đầu tư**.
 - Cần rà soát lại tin đăng để tránh các lỗi từ khóa giật tít sai sự thật, vi phạm quy định pháp lý về quảng cáo bất động sản.
 
-## Workflow / Quy trình thực hiện
+## Quy trình thực hiện
 
 1. **Kiểm tra tính trung thực & Pháp lý thông tin:**
 2. **Tối ưu Tiêu đề (Hook) theo từng nền tảng:**
@@ -22,42 +22,42 @@ Write real estate listings and project sales kits. Viết tin đăng và tạo t
 4. **Xây dựng Tài liệu dự án & Kịch bản tư vấn (nếu yêu cầu):**
 5. **Tối ưu phân phối đa kênh (Multi-channel Adaptation):**
 
-## Inside This Skill / Tài liệu bên trong
+## Tài liệu bên trong
 
-- [skills/ai-bat-dong-san/SKILL.md](./skills/ai-bat-dong-san/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
-- [skills/ai-bat-dong-san/references/templates.md](./skills/ai-bat-dong-san/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
+- [skills/ai-bat-dong-san/SKILL.md](./skills/ai-bat-dong-san/SKILL.md) - Tài liệu hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và tiêu chuẩn kiểm tra.
+- [skills/ai-bat-dong-san/references/templates.md](./skills/ai-bat-dong-san/references/templates.md) - Biểu mẫu và ví dụ thực tế sẵn sàng áp dụng.
 
 ---
 
-## Installation / Cài đặt
+## Hướng dẫn cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-bat-dong-san.git
 ```
 
-### Antigravity (Plugin)
-Copy `ai-bat-dong-san/` into your plugins directory / Chép thư mục `ai-bat-dong-san/` vào:
+### Antigravity (Dạng Plugin)
+Chép thư mục `ai-bat-dong-san/` vào thư mục plugins:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-bat-dong-san\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-bat-dong-san/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
-Copy `skills/ai-bat-dong-san/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Dạng Skill độc lập)
+Chép thư mục `skills/ai-bat-dong-san/` vào `~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án của bạn.
 
 ---
 
-## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+## Chức năng Cốt lõi
 
-1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-bat-dong-san/SKILL.md` and bilingual templates in `skills/ai-bat-dong-san/references/templates.md`.
-2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+1. **Thực thi AI có cấu trúc:** Nạp toàn bộ quy trình vận hành trong `skills/ai-bat-dong-san/SKILL.md` và biểu mẫu chuẩn tại `skills/ai-bat-dong-san/references/templates.md`.
+2. **Kiểm tra dữ liệu đầu vào:** Xác thực các trường ngữ cảnh bắt buộc (`goal`, `context`, `audience`, `outputFormat`) trước khi thực thi.
 
-### Sample Prompts / Câu lệnh mẫu
+### Câu lệnh mẫu
 - *"Cần viết tin đăng bán hoặc cho thuê nhà phố, đất nền, căn hộ chung cư, biệt thự, shophouse lên Batdongsan.com.vn, Chợ Tốt, Zalo hoặc Facebook"*
 - *"Cần biên soạn nội dung Sales Kit, Brochure hoặc bài PR giới thiệu dự án bất động sản mới mở bán"*
 - *"Cần chuẩn bị kịch bản gọi điện (Telesales), tin nhắn chăm sóc hoặc tư vấn trực tiếp cho hai tệp khách khác nhau: khách mua ở thực và khách đầu tư"*
 
 ---
 
-## License / Giấy phép
+## Giấy phép
 
-Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
-Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Bản quyền (c) 2026 Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC).
+Xuất bản bởi [Công ty TNHH Phát triển Cộng đồng Doanh nghiệp Việt Nam (VBC)](https://github.com/vbc-official).

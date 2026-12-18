@@ -1,23 +1,23 @@
 ---
 name: ai-bat-dong-san
 description: >-
-  Use when applying AI Bất Động Sản: Viết tin đăng bất động sản thu hút và đúng pháp lý cho Batdongsan.com.vn, Chợ Tốt, Facebook; đồng thời xây dựng Sales Kit/Brochure dự án và kịch bản tư vấn phân loại khách mua ở thực và khách đầu tư.
+  Kích hoạt khi: Viết tin đăng bất động sản thu hút và đúng pháp lý cho Batdongsan.com.vn, Chợ Tốt, Facebook; đồng thời xây dựng Sales Kit/Brochure dự án và kịch bản tư vấn phân loại khách mua ở thực và khách đầu tư.
 ---
 
 # AI Bất Động Sản - Tin Đăng Chuẩn Pháp Lý & Tài Liệu Bán Hàng
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này hỗ trợ môi giới và chuyên viên kinh doanh bất động sản tại Việt Nam tạo ra tin đăng chuyển đổi cao trên các kênh phổ biến (Batdongsan.com.vn, Chợ Tốt, Facebook), tài liệu giới thiệu dự án (Sales Kit / Brochure) và kịch bản tư vấn sát tâm lý từng nhóm khách hàng.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Cần viết tin đăng bán hoặc cho thuê nhà phố, đất nền, căn hộ chung cư, biệt thự, shophouse lên Batdongsan.com.vn, Chợ Tốt, Zalo hoặc Facebook.
 - Cần biên soạn nội dung Sales Kit, Brochure hoặc bài PR giới thiệu dự án bất động sản mới mở bán.
 - Cần chuẩn bị kịch bản gọi điện (Telesales), tin nhắn chăm sóc hoặc tư vấn trực tiếp cho hai tệp khách khác nhau: **khách mua ở thực** và **khách đầu tư**.
 - Cần rà soát lại tin đăng để tránh các lỗi từ khóa giật tít sai sự thật, vi phạm quy định pháp lý về quảng cáo bất động sản.
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Nếu môi giới chỉ đưa thông tin vắn tắt (ví dụ: *"bán nhà Q7, 80m2, 6.5 tỷ"*), hãy khai thác hoặc điền placeholder `[Cần bổ sung]` cho các trường sau:
 
@@ -32,7 +32,7 @@ Nếu môi giới chỉ đưa thông tin vắn tắt (ví dụ: *"bán nhà Q7, 
    - Mặc định tạo phiên bản tối ưu SEO cho **Batdongsan.com.vn** (đầy đủ thông số) và 1 phiên bản ngắn gọn, giàu cảm xúc cho **Facebook/Zalo**.
    - Tệp khách mặc định: Cân bằng giữa yếu tố an cư và giữ tiền/tăng giá.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 1. **Kiểm tra tính trung thực & Pháp lý thông tin:**
    - Loại bỏ các từ ngữ cam kết lợi nhuận vô căn cứ (*"cam kết lời 100%"*, *"chắc chắn X2"*) hoặc thông tin pháp lý mập mờ (*"sổ chung" nhưng lại viết thành "sổ riêng"*).
@@ -71,7 +71,7 @@ Nếu môi giới chỉ đưa thông tin vắn tắt (ví dụ: *"bán nhà Q7, 
   - Đối với sản phẩm cho thuê, nêu rõ tiền cọc (thường 2 tháng), kỳ thanh toán, thời hạn hợp đồng tối thiểu và các chi phí vận hành (điện, nước, phí quản lý, gửi xe).
   - Kiểm tra kỹ quyền sử dụng tiện ích chung (hồ bơi, gym, chỗ đậu xe ô tô) đối với căn hộ chung cư để tư vấn chính xác cho khách thuê/mua ở thực.
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Tùy theo yêu cầu của môi giới, đầu ra bao gồm các phần sau:
 
@@ -80,7 +80,7 @@ Tùy theo yêu cầu của môi giới, đầu ra bao gồm các phần sau:
 3. **Cấu trúc Sales Kit / Brochure dự án** (khi làm tài liệu dự án: tóm tắt 5 điểm bán hàng độc nhất - USP, bảng chính sách thanh toán).
 4. **Kịch bản tư vấn & Xử lý từ chối** (so sánh góc nhìn Mua ở thực vs Đầu tư, kèm 2-3 câu trả lời mẫu khi khách chê giá cao hoặc lo ngại pháp lý).
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi hoàn tất, kiểm tra kỹ các tiêu chí sau và tham khảo mẫu tại [references/templates.md](./references/templates.md):
 

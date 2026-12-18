@@ -1,6 +1,6 @@
 {
   "name": "ai-bat-dong-san",
-  "displayName": "AI Bất Động Sản - Write real estate listings and project sales kits | Viết tin đăng và tạo tài liệu giới thiệu dự án",
+  "displayName": "AI Bất Động Sản - Viết tin đăng và tạo tài liệu giới thiệu dự án",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-bat-dong-san",
   "homepage": "https://github.com/vbc-official",
-  "description": "Write real estate listings and project sales kits. Viết tin đăng và tạo tài liệu giới thiệu dự án. Target: Real Estate Agents / Môi giới bất động sản.",
+  "description": "Viết tin đăng và tạo tài liệu giới thiệu dự án. Đối tượng: Môi giới bất động sản.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần viết tin đăng bán hoặc cho thuê nhà phố, đất nền, căn hộ chung cư, biệt thự, shophouse lên Batdongsan.com.vn, Chợ Tốt, Zalo hoặc Facebook",
