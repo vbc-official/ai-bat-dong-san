@@ -1,17 +1,7 @@
 ---
 name: ai-bat-dong-san
-description: "Viết tin đăng bất động sản thu hút và đúng pháp lý cho Batdongsan.com.vn, Chợ Tốt, Facebook; đồng thời xây dựng Sales Kit/Brochure dự án và kịch bản tư vấn phân loại khách mua ở thực và khách đầu tư."
-metadata:
-  code: "AI-28"
-  title: "AI Bất Động Sản"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Môi giới bất động sản"
-  menu_categories:
-    - "Marketing"
-    - "Writing"
-    - "Made for Vietnam"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Bất Động Sản: Viết tin đăng bất động sản thu hút và đúng pháp lý cho Batdongsan.com.vn, Chợ Tốt, Facebook; đồng thời xây dựng Sales Kit/Brochure dự án và kịch bản tư vấn phân loại khách mua ở thực và khách đầu tư.
 ---
 
 # AI Bất Động Sản - Tin Đăng Chuẩn Pháp Lý & Tài Liệu Bán Hàng
